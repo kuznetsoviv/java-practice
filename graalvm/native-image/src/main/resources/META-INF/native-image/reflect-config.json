@@ -1,0 +1,9 @@
+[
+  {
+    "name": "ru.kuznetsoviv.graalvm.inative.Greeter",
+    "methods": [
+      { "name": "<init>", "parameterTypes": [] },
+      { "name": "sayHello", "parameterTypes": ["java.lang.String"] }
+    ]
+  }
+]
